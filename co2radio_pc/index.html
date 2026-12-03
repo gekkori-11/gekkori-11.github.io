@@ -146,8 +146,8 @@
             window.matchMedia("(min-width: 768px)").matches &&
             window.matchMedia("(pointer: fine)").matches;
 
-        if (isPC && !location.pathname.startsWith("/co2radio/pc/")) {
-            location.replace("/co2radio/pc/");
+        if (isPC && !location.pathname.startsWith("/co2radio_pc/")) {
+            location.replace("/co2radio_pc/");
         } else if (window.matchMedia("(max-width: 767px)").matches) {
             location.replace("/co2radio/");
         }
