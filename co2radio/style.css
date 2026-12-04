@@ -107,7 +107,7 @@ main h1 {
     border-radius: 3vw;
     color: white;
     border-color: white;
-    border-width: 2px;
+    border-width: 0.1vw;
     border-style: solid;
 }
 
@@ -211,6 +211,13 @@ main h1 {
     padding-inline: 3.5vw;
     color: rgb(193, 199, 233);
     padding-bottom: 0.7vw;
+}
+
+#info_btn {
+    display: flex;
+    justify-content: center;
+    padding-top: 3vw;
+    padding-bottom: 5vw;
 }
 
 #kikaku {
@@ -504,13 +511,13 @@ main h1 {
 .jikai_contents h3 {
     margin: 0;
     color: rgb(193, 199, 233);
-    font-size: clamp(14px, 2.7vw, 24px);
+    font-size: 2.7vw;
     line-height: 1.4;
 }
 
 .jikai_contents p {
     margin: 0;
-    font-size: clamp(18px, 4.2vw, 40px);
+    font-size: 3.5vw;
     line-height: 1.4;
     overflow-wrap: anywhere;
 }
@@ -543,7 +550,7 @@ main h1 {
     border-radius: 3vw;
     color: white;
     border-color: white;
-    border-width: 2px;
+    border-width: 0.1vw;
     border-style: solid;
 }
 
