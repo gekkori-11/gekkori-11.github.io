@@ -589,3 +589,55 @@ main h1 {
     font-family: "BBH Bogle", sans-serif;
     letter-spacing: 0.6vw;
 }
+
+#archive_h1 {
+    font-size: 5.5vw;
+    text-align: center;
+    color: white;
+    margin-block: 8vw;
+}
+
+#archives {
+    width: 100%;
+    margin-inline: auto;
+}
+
+.archive {
+    background-color: rgba(24, 41, 73, 0.3);
+    backdrop-filter: blur(8px);
+    width: 80%;
+    padding: 2vw;
+    border-radius: 10vw;
+    margin-inline: auto;
+    text-align: center;
+    justify-content: center;
+    margin-bottom: 5vw;
+    padding-bottom: 5vw;
+}
+
+.archive h1 {
+    font-size: 3.5vw;
+    color: white;
+}
+
+.archive img {
+    margin-top: 1vw;
+    width: 80%;
+    border-radius: 5vw;
+}
+
+.archive_url {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 6vw;
+}
+
+.archive a {
+    background-color: white;
+    color: #000000;
+    padding: 2.5vw;
+    text-decoration: none;
+    font-size: 2.5vw;
+    border-radius: 3vw;
+}
