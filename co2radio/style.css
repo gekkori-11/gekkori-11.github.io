@@ -621,7 +621,9 @@ main h1 {
 }
 
 .archive img {
+    display: block;
     margin-top: 1vw;
+    margin-inline: auto;
     width: 80%;
     border-radius: 5vw;
 }
@@ -653,6 +655,10 @@ main h1 {
 
 .no {
     position: absolute;
-    top: -4vw;
-    left: 10vw;
+    top: 1vw;
+    left: 13%;
+}
+
+.no h2 {
+    margin: 0;
 }
