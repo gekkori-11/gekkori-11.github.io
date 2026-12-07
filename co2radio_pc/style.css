@@ -16,7 +16,6 @@ header {
     top: 0;
     border-color:darkgrey;
     z-index: 1000;
-    height: ;
 }
 
 #upperleftimg {
@@ -45,7 +44,7 @@ body {
 #menu a {
     color: #ffffff;
     text-decoration: none;
-    font-size: 1vw;
+    font-size: clamp(16px, calc(14px - 1vw), 24px);
 }
 
 main {
@@ -593,5 +592,82 @@ main h1 {
     justify-content: center;
     background-color: rgb(24, 41, 73);
     padding: 2vw;
+    font-size: 2vw;
+}
+
+#archive_h1 {
+    font-size: 2.5vw;
+    text-align: center;
+    color: white;
+    margin-block: 4vw;
+}
+
+#archives {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2vw;
+    width: 90%;
+    margin-inline: auto;
+}
+
+.archive {
+    background-color: rgba(24, 41, 73, 0.3);
+    backdrop-filter: blur(8px);
+    width: 80%;
+    padding: 2vw;
+    padding-bottom: 3vw;
+    border-radius: 6vw;
+    margin-inline: auto;
+    text-align: center;
+    justify-content: center;
+    margin-bottom: 5vw;
+}
+
+.archive h1 {
+    font-size: 1.2vw;
+    color: white;
+}
+
+.archive img {
+    display: block;
+    margin-top: 1vw;
+    margin-inline: auto;
+    width: 80%;
+    border-radius: 3vw;
+}
+
+.archive_url {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3vw;
+}
+
+.archive a {
+    background-color: white;
+    color: #000000;
+    padding: 1.2vw;
+    text-decoration: none;
+    font-size: 1vw;
+    border-radius: 1.2vw;
+}
+
+.archive audio {
+    width: 75%;
+    margin-top: 1.5vw;
+}
+
+.no_archive {
+    position: relative;
+}
+
+.no {
+    position: absolute;
+    top: 1vw;
+    left: 13%;
+}
+
+.no h2 {
+    margin: 0;
     font-size: 2vw;
 }

@@ -607,6 +607,7 @@ main h1 {
     backdrop-filter: blur(8px);
     width: 80%;
     padding: 2vw;
+    padding-top: 4vw;
     border-radius: 10vw;
     margin-inline: auto;
     text-align: center;
@@ -616,7 +617,7 @@ main h1 {
 }
 
 .archive h1 {
-    font-size: 70%;
+    font-size: 3vw;
     color: white;
 }
 
